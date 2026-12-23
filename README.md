@@ -2,7 +2,7 @@
 
 Analyze sentiment from YouTube video comments using NLP and Streamlit. Just enter a YouTube video ID and your API key — the app fetches and classifies comments as Positive, Negative, or Neutral using VADER Sentiment Analysis.
 
-🌐 **Live App**: [https://chetan277pra-youtube-comment-sentiment-analyzer.streamlit.app](https://sentiment-analysis-web-app-nalt.onrender.com/)
+🌐 **Live App**: [youtube-comment-sentiment-analyzer](https://sentiment-analysis-web-app-nalt.onrender.com/)
 
 ---
 
